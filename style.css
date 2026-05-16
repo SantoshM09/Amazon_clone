@@ -81,3 +81,48 @@ border: none;
     font-size: 20px;
     color: rgba(0, 0, 0, 0.693);
 }
+.country-logo{
+    display: flex;
+    height: 15px; 
+}
+.country-select{
+    display: flex;
+}
+.country{
+    height: 45px;
+    width: 44px;
+    border: 1px transparent;
+    display: flex;
+    align-items: center;
+}
+.country:hover{
+    border: 1px solid white;
+}
+.country-name{
+    font-weight: bold;
+}
+.sign-in{
+    font-size: 12px;
+}
+.accounut{
+    font-size: 14px;
+    font-weight: bold;
+}
+.acc{
+    display: flex;
+    align-items: center;
+    border: 1px transparent;
+}
+.acc:hover{
+    border: 1px solid white;
+}
+.sign-in-selsect{
+    margin-top: 18px;
+}
+.return{
+    font-size: 12px;
+}
+.order{
+    font-size: 14px;
+    font-weight: bold;
+}
