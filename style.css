@@ -339,3 +339,8 @@ border: none;
 .sale:hover{
     border: 1px solid white;
 }
+.main-image{
+    height: 500px;
+    background-size: cover;
+    background-image: url("main-image.jpg");
+}
