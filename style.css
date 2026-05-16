@@ -150,3 +150,192 @@ border: none;
     font-size: 14px;
     padding-top: 9px;
 }
+.panel{
+    height: 40px;
+    background-color: #2d3a3a;
+    display: flex;
+    justify-content: space-evenl;
+}
+
+.fa-solid{
+    color: white;
+    font-size: 20px;
+}
+.menu{
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.menu:hover{
+    border: 1px solid white;
+}
+.fresh{
+    display: flex;
+    color: white;
+    align-items: center;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.fresh:hover{
+    border: 1px solid white;
+}
+.fresh-select{
+    font-size: 10px;
+}
+.player{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.player:hover{
+    border: 1px solid white;
+}
+.sell{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.sell:hover{
+    border: 1px solid white;
+}
+.best{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.best:hover{
+    border: 1px solid white;
+}
+.deals{
+     display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.deals:hover{
+    border: 1px solid white;
+}
+.mobiles{
+     display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.mobiles:hover{
+    border: 1px solid white;
+}
+.release{
+     display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.release:hover{
+    border: 1px solid white;
+}
+.customer{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.customer:hover{
+    border: 1px solid white;
+}
+.prime{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.prime:hover{
+    border: 1px solid white;
+}
+.prime-select{
+    font-size: 10px;
+}
+.pay{
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 14px;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.pay:hover{
+    border: 1px solid white;
+}
+.sale{
+    background-image: url("amazon-sale.jpg");
+    height: 38px;
+    width: 30%;
+    background-size: cover;
+    margin-left: 5px;
+    border: 1px transparent;
+}
+.sale:hover{
+    border: 1px solid white;
+}
