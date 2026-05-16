@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+.navbar{
+    color: white;
+    background-color: black;
+    height: 60px;
+}
+.logo{
+    height: 50px;
+    width: 100px;
+}
+.nav-logo{
+    height: 30px;
+    width: 100%;
+    background-size: cover;
+    background-image: url("amazon-logo.png");
+}
