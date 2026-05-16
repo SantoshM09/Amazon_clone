@@ -51,7 +51,7 @@
 }
 .nav-search{
     display: flex;
-    width: 670px;
+    width: 750px;
     height: 40px;
 }
 .select{
@@ -112,9 +112,11 @@ border: none;
     display: flex;
     align-items: center;
     border: 1px transparent;
+    padding: 9px;
 }
 .acc:hover{
     border: 1px solid white;
+    
 }
 .sign-in-selsect{
     margin-top: 18px;
@@ -125,4 +127,26 @@ border: none;
 .order{
     font-size: 14px;
     font-weight: bold;
+}
+.orders{
+    border: 1px transparent;
+    padding: 9px;
+}
+.orders:hover{
+    border:  1px solid white;
+}
+.icon-cart{
+    display: flex;
+    border: 1px transparent;
+    padding: 9px;
+}
+.icon-cart:hover{
+    border: 1px solid white;
+}
+.fa-solid{
+    font-size: 25px;
+}
+.cart-text{
+    font-size: 14px;
+    padding-top: 9px;
 }
