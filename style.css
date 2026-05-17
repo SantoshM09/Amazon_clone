@@ -349,14 +349,29 @@ border: none;
 }
 .box-shop{
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: lightblue;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
 }
 .box{
     height: 400px;
     width: 23%;
     background-color: white;
     padding: 20px 0px 15px;
+}
+.box1{
+    margin-top: 20px;
+}
+.box2{
+    margin-top: 20px;
+}
+.box3{
+    margin-top: 20px;
+}
+.box4{
+    margin-top: 20px;
 }
 .img1{
     height: 300px;
@@ -380,4 +395,69 @@ border: none;
 }
 .img-box2{
     margin-top: 33px;
+}
+.last{
+    background-color: #37455a;
+    color: white;
+    height: 19px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sign-in-last{
+    height: 149px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 15px;
+}
+.sign-in-see{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 45px;
+    padding-bottom: 10px;
+}
+.sign-in-button{
+    height: 30px;
+    width: 202px;
+    background-color: #ffce12;
+    border: none;
+    padding: 5px 0px;
+    border-radius: 20px;
+    
+}
+.button-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sign-in-inner{
+    
+}
+.customer-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    margin-top: 8px;
+    padding-bottom: 15px;
+}
+.Start{
+    color: #2162a1;
+    text-decoration: underline;
+}
+.back-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #37475a;
+    color: white;
+    height: 49px;
+    font-size: 13px;
+    margin-top: 5px;
+}
+.last-div{
+    
 }
