@@ -65,6 +65,11 @@
     border: none;
     background-color: #e6e6e6;
     justify-content: space-evenly;
+    
+}
+.search-select{
+    max-height: 20px;
+    overflow-y: scroll;
 }
 .icon-serach{
     background-color: #ffce19;
@@ -459,5 +464,20 @@ border: none;
     margin-top: 5px;
 }
 .last-div{
-    
+    background-color: #232f3e;
+    color: white;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 40px;
+}
+.ul p{
+    font-size: 16px;
+    font-weight: bolder;
+}
+ul a{
+    display: block;
+    font-size: 13px;
+    margin-top: 15px;
+    color: #dddddd;
 }
