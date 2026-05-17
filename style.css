@@ -11,12 +11,15 @@
     justify-content: space-evenly;
 }
 .logo{
-    height: 50px;
+    height: 35px;
     width: 100px;
 }
 .nav-logo{
-    height: 30px;
+    height: 20px;
+    width: 100%;
     background-size: cover;
+    padding: 7px;
+    padding-right: 4px;
     background-image: url("amazon-logo.png");
 }
 .border{
