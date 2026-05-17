@@ -351,12 +351,33 @@ border: none;
     display: flex;
     justify-content: space-evenly;
     background-color: lightblue;
-    
 }
 .box{
-    height: 100px;
-    width: 22%;
-    display: flex;
-    border: 1px solid black;
+    height: 400px;
+    width: 23%;
     background-color: white;
+    padding: 20px 0px 15px;
+}
+.img1{
+    height: 300px;
+    width: 300px;
+    background-size: cover;
+}
+.inner-box1{
+    align-items: center;
+    justify-content: center;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.shop-text{
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+.more{
+    margin-top: 15px;
+    color: #2162a1;
+    font-size: 13px;
+}
+.img-box2{
+    margin-top: 33px;
 }
