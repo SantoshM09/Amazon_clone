@@ -480,8 +480,28 @@ ul a{
     color: #dddddd;
 }
 .about-last{
-    height: 300px;
+    height: 200px;
+    flex-wrap: wrap;
     background-color: #131a22;
     color: white;
+    justify-content: space-evenly;
+    
+    padding: 30px 0px;
+}
+.para{
+    font-size: 12px;
+    font-weight: bold;
+}
+.about-last a{
+    font-size: 12px;
+}
+.last1{
     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.last2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
