@@ -483,4 +483,5 @@ ul a{
     height: 300px;
     background-color: #131a22;
     color: white;
+    display: flex;
 }
