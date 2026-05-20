@@ -439,9 +439,6 @@ border: none;
     justify-content: center;
     align-items: center;
 }
-.sign-in-inner{
-    
-}
 .customer-div{
     display: flex;
     align-items: center;
@@ -481,4 +478,9 @@ ul a{
     font-size: 13px;
     margin-top: 15px;
     color: #dddddd;
+}
+.about-last{
+    height: 300px;
+    background-color: #131a22;
+    color: white;
 }
