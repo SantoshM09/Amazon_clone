@@ -45,18 +45,6 @@ Amazon Clone is a static e-commerce homepage inspired by Amazon India. The proje
 | Font Awesome | Search, location, menu and cart icons via CDN |
 | Git & GitHub | Version control and source code hosting |
 
-## 🖼️ Visual Assets
-
-The following images are used in the actual storefront design; they are not full-page screenshots.
-
-| Promotional strip | Product showcase |
-| --- | --- |
-| ![Sale banner](amazon-sale.jpg) | ![Product offer](box1.jpg) |
-| ![Product promotion](box2.jpg) | ![Brand promotion](box4.jpg) |
-
-<!-- After capturing a real browser screenshot, upload screenshots/homepage.png and uncomment the following line:
-![Homepage screenshot](screenshots/homepage.png)
--->
 
 ## 📂 Project Structure
 
