@@ -13,8 +13,6 @@
 
 [Explore Source Code](https://github.com/SantoshM09/Amazon_clone) · [Report an Issue](https://github.com/SantoshM09/Amazon_clone/issues)
 
-<img src="main-image.jpg" alt="Promotional banner used in the storefront" width="100%" />
-
 </div>
 
 ---
